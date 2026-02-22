@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Course Assistant Registration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <div class="background-elements">
+    <div class="blur-circle circle-1"></div>
+    <div class="blur-circle circle-2"></div>
+    <div class="blur-circle circle-3"></div>
+  </div>
+
+  <main class="container">
+    
+    <!-- Registration Screen -->
+    <div id="registration-screen" class="glass-card fade-in">
+      <div class="header">
+        <div class="icon-wrapper">
+          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ai-icon"><path d="M12 2a2 2 0 0 1 2 2c0 1.1-.9 2-2 2s-2-.9-2-2a2 2 0 0 1 2-2z"></path><path d="M16.5 10c0-2.5-2-4.5-4.5-4.5S7.5 7.5 7.5 10c0 1.5.8 2.8 2 3.5.6.3 1 1 1 1.5v3c0 1.1.9 2 2 2s2-.9 2-2v-3c0-.5.4-1.2 1-1.5 1.2-.7 2-2 2-3.5z"></path></svg>
+        </div>
+        <h1>AI Course Assistant</h1>
+        <p class="subtitle">Register once and get your personal study assistant for assignments, notes and exam preparation.</p>
+      </div>
+
+      <form id="registration-form">
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" name="fullName" placeholder="John Doe" required>
+          <div class="error-message" id="nameError">Please enter your full name.</div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="john@example.com" required>
+          <div class="error-message" id="emailError">Please enter a valid email address.</div>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="9876543210" pattern="[0-9]{10}" required>
+          <div class="error-message" id="phoneError">Please enter a valid 10-digit phone number.</div>
+        </div>
+
+        <button type="submit" id="submit-btn">
+          <span class="btn-text">Activate My Assistant</span>
+          <span class="spinner hidden"></span>
+        </button>
+        <div class="form-error" id="formError"></div>
+      </form>
+    </div>
+
+    <!-- Success Screen -->
+    <div id="success-screen" class="glass-card hidden">
+      <div class="success-icon-wrapper">
+        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#4ade80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+      </div>
+      <h2>Registration Successful!</h2>
+      <p>Check your email. Your AI assistant access link has been sent.</p>
+      <div class="decor-line"></div>
+      <p class="small-text">You can safely close this window.</p>
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
